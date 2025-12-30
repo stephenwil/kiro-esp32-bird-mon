@@ -1,0 +1,43 @@
+# ESP32 Bird Tracker - Required Libraries
+# 
+# This file lists all the Arduino libraries required for the ESP32 Bird Tracker project.
+# Install these libraries through the Arduino IDE Library Manager or manually.
+
+# Core ESP32 Libraries (usually included with ESP32 board package)
+# - ESP32 Arduino Core
+# - WiFi
+# - FS (File System)
+# - SD_MMC
+# - esp_camera
+
+# External Libraries (install via Library Manager)
+TinyGPS++                    # GPS NMEA parsing library
+ArduinoJson                  # JSON parsing for configuration files
+
+# Optional Libraries for Future Features
+# AsyncWebServer             # For advanced web interface
+# ESPAsyncWebServer          # Alternative web server
+# WiFiManager                # WiFi configuration management
+# ArduinoOTA                 # Over-the-air updates
+
+# TensorFlow Lite Micro (requires manual installation)
+# Note: TensorFlow Lite Micro for ESP32 requires special installation
+# Follow the official TensorFlow Lite Micro for ESP32 installation guide
+# https://github.com/tensorflow/tflite-micro-arduino-examples
+
+# Hardware-specific Libraries
+# These may be required depending on your exact hardware configuration:
+# - Adafruit_Sensor          # For additional sensors
+# - DHT sensor library       # If adding temperature/humidity sensor
+# - BMP280                   # If adding barometric pressure sensor
+
+# Installation Instructions:
+# 1. Open Arduino IDE
+# 2. Go to Tools > Manage Libraries
+# 3. Search for each library name and install the latest version
+# 4. For TensorFlow Lite Micro, follow the special installation instructions
+# 5. Ensure ESP32 board package is installed (via Board Manager)
+
+# Board Package Required:
+# ESP32 by Espressif Systems (install via Board Manager)
+# URL: https://dl.espressif.com/dl/package_esp32_index.json
